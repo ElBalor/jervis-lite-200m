@@ -1,0 +1,18 @@
+[project]
+name = "jervis200m"
+version = "0.1.0"
+description = "Jervis-lite 200M — from-scratch Elbalor transformer"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.44,<5",
+    "safetensors",
+    "numpy",
+    "qsa-attention>=0.3.9",
+    "elbalor-neuron>=0.2.16",
+    "mirror-dimension>=0.3.3",
+    "phantom-gate>=1.1.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
